@@ -302,3 +302,9 @@ Bi-Daily standup:
 
 **Section I:  What items are discussed.**
 1) The accuracy of DLPredictor results for a dataset is discussed. It seems that the input data to train the model was not sufficient.
+
+
+**12/14/2021:**
+
+**Section I:  What items are discussed.**
+1) The accuracy of DLPredictor results for a dataset is discussed. It seems that outlier module does not work properly. It sets some of values in time-series to zero.
