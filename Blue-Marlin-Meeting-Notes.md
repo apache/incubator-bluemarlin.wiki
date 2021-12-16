@@ -307,4 +307,10 @@ Bi-Daily standup:
 **12/14/2021:**
 
 **Section I:  What items are discussed.**
-1) The accuracy of DLPredictor results for a dataset is discussed. It seems that outlier module does not work properly. It sets some of values in time-series to zero.
+1) The accuracy of DLPredictor results for a dataset is discussed. It seems that the outlier module does not work properly. It sets some of values in time-series to zero.
+
+
+**12/16/2021:**
+
+**Section I:  What items are discussed.**
+1) The sensitivity of the model was discussed against the training set. In DLPredictor, a slight change of the number of uckeys and traffic in (ts, outlier tables) might cause a series of uckeyes to become sparse. This should not have an effect on dlpredictor model.
