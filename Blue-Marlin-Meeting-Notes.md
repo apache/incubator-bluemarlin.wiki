@@ -335,3 +335,9 @@ Bi-Daily standup:
 1) We think that tfrecord-reader is not working properly in dlpredictor, we need to double-check it.
 2) We need to revise TBR code and test it. 
 3) We need to merge the tfrecord-generator into the lookalike pipeline.
+
+
+**01/13/2022:**
+
+**Section I:  What items are discussed.**
+1) We discussed the configuration and parameters of the dlpredictor trainer.
