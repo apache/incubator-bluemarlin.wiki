@@ -347,6 +347,6 @@ Bi-Daily standup:
 
 **Section I:  What items are discussed.**
 1) We discussed the results of DLPredictor. By changing the settings to recommended values, the error rate of the system is 10%.
-2) Following issues are raised 
-https://github.com/apache/incubator-bluemarlin/issues/31
-https://github.com/apache/incubator-bluemarlin/issues/35
+2) Following issues are raised   
+https://github.com/apache/incubator-bluemarlin/issues/31   
+https://github.com/apache/incubator-bluemarlin/issues/35    
