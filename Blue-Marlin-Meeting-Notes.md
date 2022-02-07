@@ -356,3 +356,10 @@ https://github.com/apache/incubator-bluemarlin/issues/35
 **Section I:  What items are discussed.**
 1) Using the tfrecords for the lookalike trainer is discussed. 
 https://github.com/apache/incubator-bluemarlin/issues/35  
+
+
+**02/03/2022:**
+
+**Section I:  What items are discussed.**
+1) Lookalike pipeline cannot generate TensorFlow-records for a huge number of users.
+https://github.com/apache/incubator-bluemarlin/issues/35 
