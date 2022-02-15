@@ -70,3 +70,11 @@ Public meeting discussing
 * lookalike project   
 
 https://futurewei.zoom.us/j/4589843585
+
+
+### 02/10/2022 at 8:00 am PST    
+Public meeting discussing
+* lookalike project
+* dlpredictor project   
+
+https://futurewei.zoom.us/j/4589843585
