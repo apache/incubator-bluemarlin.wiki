@@ -78,3 +78,10 @@ Public meeting discussing
 * dlpredictor project   
 
 https://futurewei.zoom.us/j/4589843585
+
+### 02/24/2022 at 8:00 am PST    
+Public meeting discussing
+* TBR project
+* Lookalike project   
+
+https://futurewei.zoom.us/j/4589843585
