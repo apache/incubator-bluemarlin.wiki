@@ -363,3 +363,9 @@ https://github.com/apache/incubator-bluemarlin/issues/35
 **Section I:  What items are discussed.**
 1) Lookalike pipeline cannot generate TensorFlow-records for a huge number of users.
 https://github.com/apache/incubator-bluemarlin/issues/35 
+
+**02/21/2022:**
+
+**Section I:  What items are discussed.**
+1) Lookalike model trainer does not scale to use multiple GPUs.
+2) TBR pipeline does not generate a functional ratio (the error rate is very high).
