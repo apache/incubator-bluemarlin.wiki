@@ -374,3 +374,8 @@ https://github.com/apache/incubator-bluemarlin/issues/35
 
 **Section I:  What items are discussed.**
 1) Lookalike model trainer does not scale to use multiple GPUs.
+
+**03/01/2022:**
+
+**Section I:  What items are discussed.**
+1) New attributes for Lookalike are discussed.
