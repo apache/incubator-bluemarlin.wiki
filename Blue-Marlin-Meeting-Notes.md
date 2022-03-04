@@ -379,3 +379,9 @@ https://github.com/apache/incubator-bluemarlin/issues/35
 
 **Section I:  What items are discussed.**
 1) New attributes for Lookalike are discussed.
+
+**03/03/2022:**
+
+**Section I:  What items are discussed.**
+1) Using TS2 for Lookalike project.
+2) TBR project concepts.
