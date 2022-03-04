@@ -97,3 +97,10 @@ Public meeting discussing
 * TBR project   
 
 https://futurewei.zoom.us/j/4589843585
+
+### 03/10/2022 at 8:00 am PST    
+Public meeting discussing
+* Lookalike project multi GPU
+* DLPredictor based on Request Factdata table   
+
+https://futurewei.zoom.us/j/4589843585
